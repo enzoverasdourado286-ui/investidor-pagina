@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investidor em 1 Hora - Transforme seu dinheiro em riqueza</title>
+    <!-- Fonte Inter para um visual clean e moderno -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        /* Estilos personalizados para o visual mais profissional e clean */
+        :root {
+            --primary-blue: #1E40AF;
+            --accent-green: #10B981;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #334155;
+        }
+
+        /* Animação sutil para o pulso do botão, para um efeito mais profissional */
+        @keyframes subtle-pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+        .subtle-pulse { animation: subtle-pulse 1.5s infinite; }
+
+        /* Estilo do FAQ para combinar com o design clean */
+        .faq-item .answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+            padding: 0 1.5rem;
+        }
+        .faq-item.open .answer {
+            max-height: 200px;
+            padding: 1.5rem;
+            transition: max-height 0.3s ease-in, padding 0.3s ease-in;
+        }
+        .faq-item button i {
+            transition: transform 0.3s ease-out;
+        }
+        .faq-item.open button i {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 antialiased">
+    <!-- Hero Section (mais clean) -->
+    <header class="bg-white text-gray-900 py-16 md:py-24 px-4 md:px-0">
+        <div class="container mx-auto max-w-6xl flex flex-col-reverse lg:flex-row items-center justify-between space-y-12 lg:space-y-0 lg:space-x-16">
+            <!-- Conteúdo de texto e oferta -->
+            <div class="text-center lg:text-left flex-1 max-w-xl">
+                <p class="text-gray-500 uppercase tracking-widest text-sm font-semibold mb-4">Seu guia para a liberdade financeira</p>
+                <h1 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">
+                    Domine o Mercado Financeiro em Apenas 
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-green-500">1 Hora</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 mb-8">
+                    Um guia prático e direto ao ponto para transformar seu dinheiro e começar a construir riqueza hoje.
+                </p>
+                <!-- Bloco de oferta aprimorado -->
+                <div class="bg-gray-50 rounded-2xl shadow-lg p-6 max-w-md mx-auto lg:mx-0">
+                    <p class="text-gray-800 font-semibold text-lg mb-2">De <span class="line-through text-red-500">R$441,00</span> por:</p>
+                    <p class="text-3xl md:text-4xl font-extrabold text-blue-600 mb-1">6x de R$9,83</p>
+                    <p class="text-xl font-bold text-blue-600 mb-4">OU R$27,90 à vista</p>
+                    <a href="https://pay.kiwify.com.br/S8kKmdn?afid=sPA2vQnE" class="subtle-pulse inline-block text-white text-lg font-bold py-4 px-8 rounded-full shadow-lg bg-green-500 hover:bg-green-600 transition-all duration-300">
+                        Garanta o seu agora!
+                    </a>
+                </div>
+            </div>
+            <!-- Imagem do Hey Investidor -->
+            <div class="flex-1 flex justify-center lg:justify-end">
+                <img src="https://hotmart.s3.amazonaws.com/product_pictures/7a623fd5-6e24-414a-a091-3315443184c2/IMAGEMPRODUTO_96ebc47af99446b28cb7cfe0818e5754.jpg" 
+                     alt="Foto de um especialista em finanças, Hey Investidor" 
+                     class="rounded-xl shadow-2xl w-full max-w-xs md:max-w-sm lg:max-w-md">
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção de Benefícios (mais limpa) -->
+    <section class="py-16 px-4 bg-gray-50">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 text-gray-800">
+                O que você vai aprender
+            </h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Benefício 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200 flex flex-col items-center text-center">
+                    <div class="bg-blue-600 p-3 rounded-full mb-4">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2 text-gray-800">Os fundamentos do investimento</h3>
+                    <p class="text-sm text-gray-600">Entenda como o dinheiro trabalha para você e não o contrário.</p>
+                </div>
+                <!-- Benefício 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200 flex flex-col items-center text-center">
+                    <div class="bg-blue-600 p-3 rounded-full mb-4">
+                        <i class="fas fa-piggy-bank text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2 text-gray-800">Como começar com pouco dinheiro</h3>
+                    <p class="text-sm text-gray-600">Você não precisa ser rico para começar a investir.</p>
+                </div>
+                <!-- Benefício 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200 flex flex-col items-center text-center">
+                    <div class="bg-blue-600 p-3 rounded-full mb-4">
+                        <i class="fas fa-shield-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2 text-gray-800">Evitar os erros mais comuns</h3>
+                    <p class="text-sm text-gray-600">Aprenda com os erros dos outros para não cometê-los.</p>
+                </div>
+                <!-- Benefício 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200 flex flex-col items-center text-center">
+                    <div class="bg-blue-600 p-3 rounded-full mb-4">
+                        <i class="fas fa-bolt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2 text-gray-800">Estratégias rápidas e eficientes</h3>
+                    <p class="text-sm text-gray-600">Métodos testados que funcionam mesmo para iniciantes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Depoimentos (mais sofisticada) -->
+    <section class="py-16 px-4 bg-white">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 text-gray-800">
+                O que dizem nossos leitores
+            </h2>
+            <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Depoimento 1 -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg border border-gray-200">
+                    <div class="flex items-center mb-4 text-yellow-400">
+                        <i class="fas fa-star mr-1"></i><i class="fas fa-star mr-1"></i><i class="fas fa-star mr-1"></i><i class="fas fa-star mr-1"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic text-lg">"Em apenas uma semana aplicando o que aprendi no ebook já consegui melhores resultados que em meses tentando por conta própria."</p>
+                    <p class="font-bold text-gray-800">- Carlos M.</p>
+                </div>
+                <!-- Depoimento 2 -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg border border-gray-200">
+                    <div class="flex items-center mb-4 text-yellow-400">
+                        <i class="fas fa-star mr-1"></i><i class="fas fa-star mr-1"></i><i class="fas fa-star mr-1"></i><i class="fas fa-star mr-1"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic text-lg">"Finalmente entendi como investir de forma simples. O livro explica tudo de maneira clara e direta ao ponto."</p>
+                    <p class="font-bold text-gray-800">- Ana P.</p>
+                </div>
+                <!-- Depoimento 3 -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg border border-gray-200">
+                    <div class="flex items-center mb-4 text-yellow-400">
+                        <i class="fas fa-star mr-1"></i><i class="fas fa-star mr-1"></i><i class="fas fa-star mr-1"></i><i class="fas fa-star mr-1"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic text-lg">"Valeu cada centavo! Em menos de uma hora de leitura já tinha um plano claro para começar a investir."</p>
+                    <p class="font-bold text-gray-800">- Ricardo S.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Garantia -->
+    <section class="py-16 px-4 bg-gray-100">
+        <div class="container mx-auto max-w-4xl text-center">
+            <div class="bg-white p-8 rounded-2xl border-4 border-blue-500 shadow-xl">
+                <i class="fas fa-shield-alt text-blue-500 text-6xl mb-6"></i>
+                <h2 class="text-3xl font-extrabold mb-4 text-gray-800">Garantia de 7 Dias</h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Se em 7 dias você não achar que este e-book valeu cada centavo do investimento, 
+                    devolvemos seu dinheiro sem questionamentos. <span class="font-bold text-blue-600">Sem risco para você!</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Oferta Limitada (mais clean) -->
+    <section id="oferta" class="bg-gray-900 text-white py-16 px-4 md:px-0">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold mb-6">OFERTA POR TEMPO LIMITADO!</h2>
+            <div class="bg-white text-gray-800 rounded-2xl shadow-2xl p-8 max-w-2xl mx-auto">
+                <!-- Temporizador com estilo visual aprimorado -->
+                <div class="flex justify-center mb-6">
+                    <div class="bg-red-600 text-white px-6 py-3 rounded-full font-bold text-lg flex items-center shadow-lg">
+                        <i class="fas fa-clock mr-2 text-xl"></i>
+                        <span id="countdown-timer"></span>
+                    </div>
+                </div>
+                
+                <p class="text-lg mb-4">De <span class="line-through text-red-500">R$441,00</span> por:</p>
+                <p class="text-4xl md:text-5xl font-extrabold text-blue-600 mb-2">6x de R$9,83</p>
+                <p class="text-2xl font-extrabold text-blue-600 mb-6">OU R$27,90 à vista</p>
+                
+                <ul class="text-left mb-8 space-y-4 max-w-md mx-auto text-lg">
+                    <li class="flex items-center">
+                        <i class="fas fa-check-circle text-green-500 mr-3 text-2xl"></i>
+                        <span>Ebook completo "Investidor em 1 Hora" (PDF, ePub, Mobi)</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-check-circle text-green-500 mr-3 text-2xl"></i>
+                        <span>Bônus: Planilha de acompanhamento de investimentos</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-check-circle text-green-500 mr-3 text-2xl"></i>
+                        <span>Bônus: Lista dos melhores apps para investir</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-check-circle text-green-500 mr-3 text-2xl"></i>
+                        <span>Garantia de 7 dias</span>
+                    </li>
+                </ul>
+                
+                <a href="https://pay.kiwify.com.br/S8kKmdn?afid=sPA2vQnE" class="subtle-pulse inline-block text-white text-xl font-bold py-4 px-8 rounded-full shadow-lg bg-green-500 hover:bg-green-600 transition-all duration-300">
+                    <i class="fas fa-shopping-cart mr-3"></i> GARANTA O SEU AGORA!
+                </a>
+                
+                <p class="text-sm text-gray-500 mt-6">
+                    <i class="fas fa-lock mr-2 text-blue-500"></i> Pagamento 100% seguro
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Perguntas Frequentes -->
+    <section class="py-16 px-4 bg-gray-50">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 text-gray-800">
+                Perguntas Frequentes
+            </h2>
+            
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="border border-gray-200 rounded-lg shadow-sm faq-item bg-white">
+                    <button class="flex justify-between items-center w-full text-left font-bold text-gray-800 p-5 focus:outline-none">
+                        <span>Como receberei o e-book após a compra?</span>
+                        <i class="fas fa-chevron-down text-gray-500"></i>
+                    </button>
+                    <div class="answer text-gray-600">
+                        <p>Imediatamente após a confirmação do pagamento, você receberá um e-mail com os links para download do e-book nos formatos PDF, ePub e Mobi, além dos bônus.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="border border-gray-200 rounded-lg shadow-sm faq-item bg-white">
+                    <button class="flex justify-between items-center w-full text-left font-bold text-gray-800 p-5 focus:outline-none">
+                        <span>Preciso ter conhecimento prévio para entender o conteúdo?</span>
+                        <i class="fas fa-chevron-down text-gray-500"></i>
+                    </button>
+                    <div class="answer text-gray-600">
+                        <p>Não! O e-book foi escrito justamente para quem está começando do zero. Todos os conceitos são explicados de forma simples e direta.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="border border-gray-200 rounded-lg shadow-sm faq-item bg-white">
+                    <button class="flex justify-between items-center w-full text-left font-bold text-gray-800 p-5 focus:outline-none">
+                        <span>Quanto tempo leva para ver resultados?</span>
+                        <i class="fas fa-chevron-down text-gray-500"></i>
+                    </button>
+                    <div class="answer text-gray-600">
+                        <p>Algumas estratégias você pode começar a aplicar imediatamente, enquanto outras dependem do tempo de mercado. O importante é que você estará no caminho certo desde o primeiro dia.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="border border-gray-200 rounded-lg shadow-sm faq-item bg-white">
+                    <button class="flex justify-between items-center w-full text-left font-bold text-gray-800 p-5 focus:outline-none">
+                        <span>Como funciona a garantia de 7 dias?</span>
+                        <i class="fas fa-chevron-down text-gray-500"></i>
+                    </button>
+                    <div class="answer text-gray-600">
+                        <p>Se dentro de 7 dias após a compra você não estiver satisfeito, basta nos enviar um e-mail que devolveremos 100% do seu dinheiro, sem questionamentos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção CTA Final -->
+    <section class="bg-white py-12 px-4 md:px-0">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold mb-6 text-gray-800">Não deixe essa oportunidade passar!</h2>
+            <p class="text-lg mb-8 max-w-2xl mx-auto text-gray-600">Comece hoje sua jornada como investidor e transforme seu dinheiro em riqueza.</p>
+            
+            <div class="bg-gray-50 rounded-2xl shadow-xl p-8 max-w-2xl mx-auto">
+                <p class="text-gray-800 font-bold text-lg mb-2">De <span class="line-through text-red-500">R$441,00</span> por:</p>
+                <p class="text-4xl md:text-5xl font-extrabold text-blue-600 mb-2">6x de R$9,83</p>
+                <p class="text-2xl font-extrabold text-blue-600 mb-6">OU R$27,90 à vista</p>
+                
+                <div class="mb-6 p-4 bg-red-100 border border-red-300 rounded-lg">
+                    <p class="text-red-800 font-bold">
+                        <i class="fas fa-exclamation-triangle mr-2"></i> ATENÇÃO: Esta oferta especial termina em breve!
+                    </p>
+                </div>
+                
+                <a href="https://pay.kiwify.com.br/S8kKmdn?afid=sPA2vQnE" class="subtle-pulse inline-block text-white text-xl font-bold py-4 px-8 rounded-full shadow-lg bg-green-500 hover:bg-green-600 transition-all duration-300">
+                    <i class="fas fa-arrow-down mr-3"></i> QUERO ME TORNAR UM INVESTIDOR AGORA!
+                </a>
+                
+                <p class="text-sm text-gray-500 mt-6">
+                    <i class="fas fa-lock mr-2 text-blue-500"></i> Compra 100% segura
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-900 text-white py-8 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <p>© 2023 Investidor em 1 Hora. Todos os direitos reservados.</p>
+            <p class="mt-2 text-gray-400 text-sm space-x-4">
+                <a href="#" class="hover:underline">Termos de Serviço</a> | 
+                <a href="#" class="hover:underline">Política de Privacidade</a> | 
+                <a href="#" class="hover:underline">Contato</a>
+            </p>
+            <p class="mt-4 text-gray-500 text-xs max-w-2xl mx-auto">
+                Este site não é afiliado ao Facebook ou a qualquer entidade do Facebook. Depois que você sair do Facebook, a responsabilidade não é deles e sim do nosso site. Fazemos todos os esforços para indicar claramente e mostrar todas as provas do produto e usamos resultados reais. Nós não vendemos o seu e-mail ou qualquer informação para terceiros. Jamais fazemos nenhum tipo de spam.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Lógica para o temporizador de contagem regressiva
+        function updateCountdown() {
+            const now = new Date();
+            const endOfDay = new Date();
+            endOfDay.setHours(23, 59, 59, 999);
+            
+            const diff = endOfDay - now;
+            
+            if (diff <= 0) {
+                // If the offer has expired, show a message.
+                document.getElementById('countdown-timer').innerHTML = `OFERTA ENCERRADA`;
+                return;
+            }
+            
+            // Calculate hours, minutes, and seconds from the difference.
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            // Update the display with zero-padded numbers.
+            document.getElementById('countdown-timer').innerHTML = 
+                `Termina em: ${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+        }
+        
+        // Update the countdown every second.
+        setInterval(updateCountdown, 1000);
+        // Call it immediately to avoid a 1-second delay at page load.
+        updateCountdown();
+
+        // Lógica para o FAQ
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const button = item.querySelector('button');
+            button.addEventListener('click', () => {
+                const wasOpen = item.classList.contains('open');
+
+                // Fecha todos os outros FAQs
+                faqItems.forEach(faq => faq.classList.remove('open'));
+
+                // Se não estava aberto, abre o atual
+                if (!wasOpen) {
+                    item.classList.add('open');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
